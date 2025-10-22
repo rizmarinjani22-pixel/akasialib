@@ -1,0 +1,2 @@
+ID_Peminjaman,ID_Anggota,Nama_Anggota,ID_Buku,Judul_Buku,Tgl_Pinjam,Tgl_Jatuh_Tempo,Status_Telat,Denda_Saat_Ini
+PM001,AG001,"Rizma (Regular)",BK001,"Laskar Pelangi",2025-10-11,2025-10-18,TELAT 3 HARI,3000

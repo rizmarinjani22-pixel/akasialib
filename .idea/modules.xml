@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/AkasiaLib/AkasiaLib.iml" filepath="$PROJECT_DIR$/AkasiaLib/AkasiaLib.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Modul dasar kotlin.iml" filepath="$PROJECT_DIR$/Modul dasar kotlin.iml" />
+      <module fileurl="file://$USER_HOME$/Documents/PBO/kuisminggu2/kuisminggu2.iml" filepath="$USER_HOME$/Documents/PBO/kuisminggu2/kuisminggu2.iml" />
+    </modules>
+  </component>
+</project>
